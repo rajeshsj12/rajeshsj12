@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- Animated Local SVG Header (commit rajesh-header.svg to your repo root) -->
 <img src="./rajesh-header.svg" width="100%" alt="Rajesh S — Hybrid Solutions Engineer" />
 
 <br/>
@@ -15,35 +14,15 @@
 
 ---
 
-## 👨‍💻 About Me (Code Mode)
+## 👨‍💻 About Me
 
-```python
-class RajeshS:
-    def __init__(self):
-        self.role = "Hybrid Solutions Engineer (Business + Data + Code)"
-        self.experience = "~6.5 years (3 yrs Operations + ~3.5 yrs Analytics, BI & Software)"
-        self.education = [
-            "MBA in Operations & Business Analytics (Anna University, CGPA: 7.9)",
-            "BE in Mechanical Engineering (Anna University, CGPA: 6.7)",
-        ]
-        self.core_tracks = [
-            "EPM & FP&A Systems (Jedox, OLAP, COA/GL Reconciliation)",
-            "BI & Data Engineering (SQL, ETL/ELT, Microsoft Fabric, Power BI)",
-            "Full-Stack & AI Automation (Next.js, M365 Graph API, Python FastMCP)",
-        ]
-        self.currently_exploring = [
-            "Model Context Protocol (MCP) Architectures",
-            "Metadata-Driven EPM Governance",
-            "Agentic AI & Text-to-DAX Workflows",
-        ]
-```
+I am a **Hybrid Solutions Engineer** with **~6.5 years of total experience** (3 years in manufacturing and operations + ~3.5 years in analytics, BI, and software engineering). Armed with a **BE in Mechanical Engineering** and an **MBA in Operations & Business Analytics**, I translate complex financial and operational rules—such as Chart of Accounts (COA) restructurings and warehouse inventory bottlenecks—directly into scalable ETL pipelines, OLAP models, conversational MCP servers, and custom full-stack web applications.
+
+- **EPM & FP&A Systems:** Jedox Web, OLAP Cubes & Business Rules, COA & GL/CapEx Reconciliation, Dynamic Model Contracts
+- **BI & Data Engineering:** SQL (Window Functions, Calendar Spine-Filling), ETL/ELT Pipelines, Microsoft Fabric, Power BI (DAX, Semantic Models)
+- **Full-Stack & AI Automation:** Next.js, React.js, M365 Graph API / Office.js Add-ins, Python FastMCP Servers, AI Text-to-DAX Workflows
 
 ### 📊 Key Impact Highlights
-
-<div align="center">
-  <!-- Animated Local SVG Metrics Strip (commit rajesh-metrics.svg to your repo root) -->
-  <img src="./rajesh-metrics.svg" width="100%" alt="Key Impact Metrics" />
-</div>
 
 | **35% Faster** | **50% Reduction** | **100% Accuracy** | **20% Cleared** |
 | :---: | :---: | :---: | :---: |
@@ -68,7 +47,7 @@ class RajeshS:
 ## 🌟 Featured Architecture & Case Studies
 
 ### 1. Read-Only Multi-Tenant MCP Server for Conversational EPM Analytics
-*Enterprise AI & Financial Analytics Architecture*
+*Enterprise AI & Financial Analytics Architecture (Studio 360 MCP Server)*
 
 ```mermaid
 flowchart LR
@@ -153,13 +132,3 @@ timeline
 - **Modern UI/UX Dashboard Design in Power BI Desktop** — Udemy *(Jul 2023)*
 
 </details>
-
----
-
-## 📈 Dynamic GitHub Analytics & Animations
-
-<!--
-  Tip from awesome-github-profile-readme:
-  - Keep your existing GitHub Stats, Streak, Trophies, and Activity Graph image lines right here.
-  - To add the animated Contribution Snake, set up the Platane/snk GitHub Action in this repo.
--->
