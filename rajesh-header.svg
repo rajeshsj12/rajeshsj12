@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Rajesh S — Hybrid Solutions Engineer">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120" />
-      <stop offset="50%" stop-color="#111827" />
-      <stop offset="100%" stop-color="#0F172A" />
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
     </linearGradient>
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="50%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#34D399" />
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
     </linearGradient>
     <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22" />
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.22" />
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.22"/>
     </linearGradient>
     <style>
       .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 800; font-size: 54px; fill: #F8FAFC; letter-spacing: -0.5px; }
-      .subtitle { font-family: 'Fira Code', 'Cascadia Code', Consolas, monospace; font-weight: 600; font-size: 20px; fill: #38BDF8; }
-      .tagline { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 400; font-size: 16px; fill: #94A3B8; }
+      .subtitle { font-family: 'Fira Code', 'Cascadia Code', Consolas, monospace; font-weight: 600; font-size: 16px; fill: #38BDF8; }
+      .tagline { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 400; font-size: 15.5px; fill: #94A3B8; }
       .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 600; font-size: 12.5px; fill: #E2E8F0; }
       @keyframes floatSlow {
         0%, 100% { transform: translateY(0px); }
@@ -45,71 +45,71 @@
     </style>
   </defs>
 
-  
-  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)" />
+  <!-- Background -->
+  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)"/>
 
-  
+  <!-- Subtle Grid Pattern -->
   <g stroke="#1E293B" stroke-width="1" opacity="0.45">
-    <line x1="0" y1="70" x2="1200" y2="70" />
-    <line x1="0" y1="140" x2="1200" y2="140" />
-    <line x1="0" y1="210" x2="1200" y2="210" />
-    <line x1="200" y1="0" x2="200" y2="280" />
-    <line x1="400" y1="0" x2="400" y2="280" />
-    <line x1="600" y1="0" x2="600" y2="280" />
-    <line x1="800" y1="0" x2="800" y2="280" />
-    <line x1="1000" y1="0" x2="1000" y2="280" />
+    <line x1="0" y1="70" x2="1200" y2="70"/>
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="200" y1="0" x2="200" y2="280"/>
+    <line x1="400" y1="0" x2="400" y2="280"/>
+    <line x1="600" y1="0" x2="600" y2="280"/>
+    <line x1="800" y1="0" x2="800" y2="280"/>
+    <line x1="1000" y1="0" x2="1000" y2="280"/>
   </g>
 
-  
-  <path class="wave-anim" d="M0,220 C240,170 420,265 680,210 C920,160 1060,235 1200,195 L1200,280 L0,280 Z" fill="url(#waveGrad1)" />
+  <!-- Animated Wave -->
+  <path class="wave-anim" d="M0,220 C240,170 420,265 680,210 C920,160 1060,235 1200,195 L1200,280 L0,280 Z" fill="url(#waveGrad1)"/>
 
-  
-  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accentGrad)" />
-  <rect class="shimmer" x="0" y="0" width="180" height="4" fill="#FFFFFF" opacity="0.55" />
+  <!-- Top Accent Line & Shimmer -->
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accentGrad)"/>
+  <rect class="shimmer" x="0" y="0" width="180" height="4" fill="#FFFFFF" opacity="0.55"/>
 
-  
+  <!-- Status Badge (Position wrapped outside animation class) -->
   <g transform="translate(64, 42)">
     <g class="fade-1">
-      <rect x="0" y="0" width="268" height="30" rx="15" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
-      <circle class="dot-pulse" cx="20" cy="15" r="5" fill="#10B981" />
+      <rect x="0" y="0" width="268" height="30" rx="15" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+      <circle class="dot-pulse" cx="20" cy="15" r="5" fill="#10B981"/>
       <text x="36" y="19.5" class="pill-text">Hybrid Solutions Engineer • ~6.5 Yrs</text>
     </g>
   </g>
 
-  
+  <!-- Main Name -->
   <g class="fade-1">
     <text x="64" y="132" class="title">Rajesh S</text>
   </g>
 
-  
+  <!-- Animated Role Subtitle (Resized to 16px for clean spacing) -->
   <g class="fade-2">
     <text x="64" y="170" class="subtitle">&gt; Business Finance + Enterprise Data + Full-Stack &amp; AI Automation_</text>
   </g>
 
-  
+  <!-- Tagline -->
   <g class="fade-3">
     <text x="64" y="202" class="tagline">MBA (Operations &amp; Business Analytics) • BE (Mechanical) • Chennai, India</text>
   </g>
 
-  
+  <!-- Right-Side Floating Stack Pills (Position wrapped outside animation class) -->
   <g transform="translate(820, 48)">
     <g class="wave-anim">
-      <rect x="0" y="0" width="150" height="34" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2" />
+      <rect x="0" y="0" width="150" height="34" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
       <text x="75" y="21.5" text-anchor="middle" class="pill-text">SQL &amp; OLAP ETL</text>
 
-      <rect x="166" y="0" width="150" height="34" rx="8" fill="#1E293B" stroke="#818CF8" stroke-width="1.2" />
+      <rect x="166" y="0" width="150" height="34" rx="8" fill="#1E293B" stroke="#818CF8" stroke-width="1.2"/>
       <text x="241" y="21.5" text-anchor="middle" class="pill-text">Jedox EPM &amp; OData</text>
 
-      <rect x="0" y="48" width="150" height="34" rx="8" fill="#1E293B" stroke="#34D399" stroke-width="1.2" />
+      <rect x="0" y="48" width="150" height="34" rx="8" fill="#1E293B" stroke="#34D399" stroke-width="1.2"/>
       <text x="75" y="69.5" text-anchor="middle" class="pill-text">Python FastMCP</text>
 
-      <rect x="166" y="48" width="150" height="34" rx="8" fill="#1E293B" stroke="#FBBF24" stroke-width="1.2" />
+      <rect x="166" y="48" width="150" height="34" rx="8" fill="#1E293B" stroke="#FBBF24" stroke-width="1.2"/>
       <text x="241" y="69.5" text-anchor="middle" class="pill-text">Fabric &amp; Power BI</text>
 
-      <rect x="0" y="96" width="150" height="34" rx="8" fill="#1E293B" stroke="#60A5FA" stroke-width="1.2" />
+      <rect x="0" y="96" width="150" height="34" rx="8" fill="#1E293B" stroke="#60A5FA" stroke-width="1.2"/>
       <text x="75" y="117.5" text-anchor="middle" class="pill-text">Next.js &amp; React</text>
 
-      <rect x="166" y="96" width="150" height="34" rx="8" fill="#1E293B" stroke="#A78BFA" stroke-width="1.2" />
+      <rect x="166" y="96" width="150" height="34" rx="8" fill="#1E293B" stroke="#A78BFA" stroke-width="1.2"/>
       <text x="241" y="117.5" text-anchor="middle" class="pill-text">M365 Graph API</text>
     </g>
   </g>
