@@ -44,41 +44,23 @@ I am a **Hybrid Solutions Engineer** with **~6.5 years of total experience** (3 
 
 ---
 
-## 🌟 Featured Architecture & Case Studies
+## 🌟 Featured Projects & Case Studies
 
-### 1. Read-Only Multi-Tenant MCP Server for Conversational EPM Analytics
-*Enterprise AI & Financial Analytics Architecture (Studio 360 MCP Server)*
-
-```mermaid
-flowchart LR
-    A["💬 Natural Language KPI Query"] --> B["⚡ FastMCP Server (Python 3.11+)"]
-    B --> C["🔒 Tenant & User Rights Filter"]
-    B --> D["📜 Model Contract & Registry Auto-Reload"]
-    B --> E["📅 Period Resolver & Chart Hints"]
-    C & D & E --> F["🌐 HTTPS OData Client"]
-    F --> G[("🧊 Live OLAP Cubes")]
-```
-
-- **Challenge:** Enable business leaders to query multi-dimensional financial KPIs in plain English without duplicating OLAP calculations in application code, breaking when admins rename cubes or dimensions, or exposing sensitive figures in logs.
-- **What Was Done:**
-  - Architected a strictly **read-only, multi-tenant MCP server** in **Python 3.11+** using the **FastMCP SDK**, integrating with enterprise OLAP cubes via **HTTPS OData APIs** across cleanly separated single-responsibility modules (tenant routing, contract validation, HTTP client, registry, period resolution, query execution, views, presentation, and logging).
-  - Engineered a metadata-driven **Model Contract** and **Registry Version** auto-reload layer mapping abstract code roles to live cube/dimension names—absorbing model renames, reordered dimensions, and new metrics automatically with zero code redeployments.
-  - Built natural-language term resolution with single-turn ambiguity clarification, fiscal period attribute mapping, automated red/amber health-threshold flagging, and structured chart-hint outputs (`tile`, `bar`, `line`, `waterfall`, `Sankey`).
-  - Enforced multi-tenant URL isolation, per-user identity and access-rights filtering, session-scoped caching (zero persistent storage of financial figures), and usage audit logging that excludes all numeric values.
-- **Knowledge Gained & Validation:** Mastered MCP tool/resource/prompt design, decoupled enterprise EPM governance, and multi-layered automated testing—implementing server-side registry checks, go-live security/rights health checks, database rename drills, and `pytest` golden-question suites to verify exact accuracy against OLAP source cubes.
-
-### 2. OLAP ETL Modernization & Financial Reconciliation *(UVID Consulting)*
+### 1. OLAP ETL Modernization & Financial Reconciliation *(UVID Consulting — Data Analytics)*
 - Refactored legacy ETL pipelines across SQL, CSV, Excel, and SFTP sources into a modular framework using **SQL window functions (calendar spine-filling)** and minimal **Groovy** scripts.
 - Built **10+ self-service Jedox Web templates** and optimized OLAP business rules—cutting data-loading cycles by **35%**, accelerating query speeds by **40%**, and reconciling **50+ GL and CapEx accounts** during a COA restructuring with **100% accuracy**.
 
-### 3. AI-Driven Text-to-DAX Analytics Portal *(UVID Consulting)*
-- Pioneered a custom **Next.js** portal integrated with **Microsoft Fabric Power BI semantic models** and an AI engine that translates plain-English questions into dynamic **DAX** queries—cutting ad-hoc reporting turnaround by **50%**.
+### 2. AI-Driven Text-to-DAX Analytics Portal *(UVID Consulting — Data Analytics & Full-Stack)*
+- Built a custom **Next.js** portal integrated with **Microsoft Fabric Power BI semantic models** and an AI engine that translates plain-English questions into dynamic **DAX** queries—cutting ad-hoc reporting turnaround by **50%**.
 
-### 4. Enterprise Microsoft 365 Signature Automation *(UVID Consulting)*
+### 3. Real-Time Warehouse BI & Aging Inventory Liquidation *(Bosch India — Data Analytics)*
+- Automated **Oracle SQL to Power BI** refresh pipelines across **10,000+ SKU locations**, saving **8+ hours/week**, improving high-rack space utilization by **10%**, and clearing **20% of aging stock** within 5 months.
+
+### 4. Enterprise Microsoft 365 Signature Automation *(UVID Consulting — Full-Stack)*
 - Engineered an internal **Next.js** app deployed on **Vercel** and integrated with **Microsoft Graph API** and **Office.js Add-in API** for dynamic branded Outlook signature injection and profile sync—adopted by **100% of corporate staff**, saving **10+ hours/month** in manual IT updates.
 
-### 5. Real-Time Warehouse BI & Aging Inventory Liquidation *(Bosch India)*
-- Automated **Oracle SQL to Power BI** refresh pipelines across **10,000+ SKU locations**, saving **8+ hours/week**, improving high-rack space utilization by **10%**, and clearing **20% of aging stock** within 5 months.
+### 5. Read-Only Multi-Tenant MCP Server *(Optional AI Extension)*
+- Built a read-only **Python FastMCP** server over HTTPS OData APIs for querying live OLAP cubes in plain English, with tenant/user-rights filtering, metadata-driven model contracts, and zero-storage audit logging.
 
 ---
 
