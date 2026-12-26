@@ -1,154 +1,165 @@
-### 📊 Results-Driven Data Analyst
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=180&section=header&text=Hi!%20I'm%20Rajesh%20S&fontSize=60&animation=fadeIn&descAlignY=60" alt="Header"/>
-</p>
+<!-- Animated Local SVG Header (commit rajesh-header.svg to your repo root) -->
+<img src="./rajesh-header.svg" width="100%" alt="Rajesh S — Hybrid Solutions Engineer" />
 
-<p align="center">
-  <a href="https://linkedin.com/in/rajeshsj12" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://leetcode.com/u/rajeshsj12/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  <a href="https://github.com/rajeshsj12" target="_blank">
-    <img src="https://komarev.com/ghpvc/?username=rajeshsj12&label=Profile%20Visitors&color=0e75b6&style=flat" alt="Profile Visitors"/>
-  </a>
-</p>
+<br/>
 
-## 💬 About Me
+**Bridging Business Finance, Enterprise Data, and Full-Stack Code**
 
-Data Analyst with a background in logistics and retail operations. I specialize in using tools like Power BI, SQL, and Python to analyze complex data, find actionable insights, and improve business processes. I have hands-on experience in building dashboards, optimizing warehouse operations, and analyzing sales data to drive efficiency and profitability.
+[LinkedIn](https://www.linkedin.com/in/rajeshsj12/) &nbsp;•&nbsp; [GitHub](https://github.com/rajeshsj12) &nbsp;•&nbsp; [LeetCode](https://leetcode.com/u/rajeshsj12/) &nbsp;•&nbsp; `rajeshsj126@gmail.com`
 
-- 🔭 Currently solving complex business problems using data analysis techniques.
-- 🌱 Exploring advanced data modeling and predictive analytics.
-- 👯 Seeking collaboration on projects in e-commerce and supply chain domains.
-- 📫 Reach me at **rajeshsj126@gmail.com**
+📍 **Chennai, Tamil Nadu, India** &nbsp;•&nbsp; 🎓 **MBA (Operations & Business Analytics)** &nbsp;•&nbsp; ⚙️ **BE (Mechanical Engineering)**
+
+</div>
 
 ---
 
-## 💡 My Philosophy
+## 👨‍💻 About Me (Code Mode)
 
-I believe solutions thrive at the intersection of technical acumen and business insight. My operations background helps me uncover the 'why' behind data, while my analytical toolkit enables impactful strategies. I'm committed to lifelong learning and bridging data with decision-making.
+```python
+class RajeshS:
+    def __init__(self):
+        self.role = "Hybrid Solutions Engineer (Business + Data + Code)"
+        self.experience = "~6.5 years (3 yrs Operations + ~3.5 yrs Analytics, BI & Software)"
+        self.education = [
+            "MBA in Operations & Business Analytics (Anna University, CGPA: 7.9)",
+            "BE in Mechanical Engineering (Anna University, CGPA: 6.7)",
+        ]
+        self.core_tracks = [
+            "EPM & FP&A Systems (Jedox, OLAP, COA/GL Reconciliation)",
+            "BI & Data Engineering (SQL, ETL/ELT, Microsoft Fabric, Power BI)",
+            "Full-Stack & AI Automation (Next.js, M365 Graph API, Python FastMCP)",
+        ]
+        self.currently_exploring = [
+            "Model Context Protocol (MCP) Architectures",
+            "Metadata-Driven EPM Governance",
+            "Agentic AI & Text-to-DAX Workflows",
+        ]
+```
+
+### 📊 Key Impact Highlights
+
+<div align="center">
+  <!-- Animated Local SVG Metrics Strip (commit rajesh-metrics.svg to your repo root) -->
+  <img src="./rajesh-metrics.svg" width="100%" alt="Key Impact Metrics" />
+</div>
+
+| **35% Faster** | **50% Reduction** | **100% Accuracy** | **20% Cleared** |
+| :---: | :---: | :---: | :---: |
+| Enterprise ETL data-loading cycles | Ad-hoc reporting turnaround via AI Text-to-DAX | Reconciliation across 50+ GL & CapEx accounts | Aging warehouse inventory at Bosch India |
 
 ---
 
-## 🛠️ Tech Stack & Core Competencies
+## 🛠️ Core Technical Stack
 
-### 💻 Technical Skills
+| Category | Technologies & Capabilities |
+| :--- | :--- |
+| **Database & SQL** | `MySQL` (Stored Procedures, Triggers, Views, Joins) · `PostgreSQL` · `Oracle SQL` · `SQL Server` · Window Functions · Calendar Spine-Filling · ACID Compliance · 1NF–3NF Normalization · Table Partitioning |
+| **ETL, Data & EPM** | `ETL/ELT Pipelines` · `Jedox Web` (ETL Server, UI-Based Transformations, Mapping Tables, OLAP Cubes & Business Rules, Self-Service Templates) · `Jedox OData API` · Dynamic Model Contracts · Role-Based Cube Mapping · `Groovy` Scripting · Metadata-Driven ETL · Multi-Source Ingestion (SFTP, CSV, Excel, SQL) |
+| **BI & Analytics** | `Microsoft Fabric` · `Power BI` (Semantic Models, DAX, Power Query, Power Pivot) · `Tableau` · `Tableau Prep` · `Python` (Pandas, SQLAlchemy, Scikit-learn, Matplotlib, Seaborn) · Advanced Excel |
+| **AI & GenAI** | `Model Context Protocol (MCP)` · `FastMCP` (Python MCP SDK) · Natural Language-to-OLAP Querying · AI Text-to-DAX Generation · Semantic Model AI Querying · Agentic AI Workflows · Prompt Engineering · AI-Assisted Code Review & QA Automation |
+| **Full-Stack Web** | `Next.js` · `React.js` · `Node.js` · `JavaScript` · `HTML5` · `CSS3` · RESTful APIs · `Firebase` · `Supabase` · `WordPress` (Live Page & Blog Deployment) · Web UI/UX |
+| **Cloud & Enterprise** | `Microsoft Graph API` · `Office.js Add-in API` · `Power Automate` · `Vercel` · `Docker` · `Linux (Ubuntu)` · `SAP ERP` · `Git/GitHub` · CI/CD Deployment Workflows · `pytest` |
+| **Domain & Methods** | Financial Data Reconciliation · Chart of Accounts (COA) & GL/CapEx Mapping · Data Quality & Validation · Gap Analysis · Root Cause Analysis · Agile |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/sql-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/power%20bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/postgresql-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-</p>
+---
 
-### 🔧 Core Competencies
+## 🌟 Featured Architecture & Case Studies
 
-- **Data Visualization**: Power BI (Dashboard Creation, DAX), Tableau, Tableau Prep
-- **Languages & Databases**: Python, MySQL (Joins, Window Functions, CTEs, Views, Indexing, Stored Procedures, Triggers, Functions), PostgreSQL
-- **Python Libraries**: Pandas (Data Manipulation), Scikit-learn (Machine Learning, Linear Regression), Seaborn & Matplotlib (Visualization)
-- **Spreadsheets & OS**: Advanced Excel (Pivot Tables, VLOOKUPs, Formulas, VBA), Windows, Linux (Ubuntu)
-- **Soft Skills**: Problem Solving, Cross-Functional Collaboration, Adaptability, Continuous Learning, Team Leadership
-- **Languages**: English, Tamil
+### 1. Read-Only Multi-Tenant MCP Server for Conversational EPM Analytics
+*Enterprise AI & Financial Analytics Architecture*
+
+```mermaid
+flowchart LR
+    A["💬 Natural Language KPI Query"] --> B["⚡ FastMCP Server (Python 3.11+)"]
+    B --> C["🔒 Tenant & User Rights Filter"]
+    B --> D["📜 Model Contract & Registry Auto-Reload"]
+    B --> E["📅 Period Resolver & Chart Hints"]
+    C & D & E --> F["🌐 HTTPS OData Client"]
+    F --> G[("🧊 Live OLAP Cubes")]
+```
+
+- **Challenge:** Enable business leaders to query multi-dimensional financial KPIs in plain English without duplicating OLAP calculations in application code, breaking when admins rename cubes or dimensions, or exposing sensitive figures in logs.
+- **What Was Done:**
+  - Architected a strictly **read-only, multi-tenant MCP server** in **Python 3.11+** using the **FastMCP SDK**, integrating with enterprise OLAP cubes via **HTTPS OData APIs** across cleanly separated single-responsibility modules (tenant routing, contract validation, HTTP client, registry, period resolution, query execution, views, presentation, and logging).
+  - Engineered a metadata-driven **Model Contract** and **Registry Version** auto-reload layer mapping abstract code roles to live cube/dimension names—absorbing model renames, reordered dimensions, and new metrics automatically with zero code redeployments.
+  - Built natural-language term resolution with single-turn ambiguity clarification, fiscal period attribute mapping, automated red/amber health-threshold flagging, and structured chart-hint outputs (`tile`, `bar`, `line`, `waterfall`, `Sankey`).
+  - Enforced multi-tenant URL isolation, per-user identity and access-rights filtering, session-scoped caching (zero persistent storage of financial figures), and usage audit logging that excludes all numeric values.
+- **Knowledge Gained & Validation:** Mastered MCP tool/resource/prompt design, decoupled enterprise EPM governance, and multi-layered automated testing—implementing server-side registry checks, go-live security/rights health checks, database rename drills, and `pytest` golden-question suites to verify exact accuracy against OLAP source cubes.
+
+### 2. OLAP ETL Modernization & Financial Reconciliation *(UVID Consulting)*
+- Refactored legacy ETL pipelines across SQL, CSV, Excel, and SFTP sources into a modular framework using **SQL window functions (calendar spine-filling)** and minimal **Groovy** scripts.
+- Built **10+ self-service Jedox Web templates** and optimized OLAP business rules—cutting data-loading cycles by **35%**, accelerating query speeds by **40%**, and reconciling **50+ GL and CapEx accounts** during a COA restructuring with **100% accuracy**.
+
+### 3. AI-Driven Text-to-DAX Analytics Portal *(UVID Consulting)*
+- Pioneered a custom **Next.js** portal integrated with **Microsoft Fabric Power BI semantic models** and an AI engine that translates plain-English questions into dynamic **DAX** queries—cutting ad-hoc reporting turnaround by **50%**.
+
+### 4. Enterprise Microsoft 365 Signature Automation *(UVID Consulting)*
+- Engineered an internal **Next.js** app deployed on **Vercel** and integrated with **Microsoft Graph API** and **Office.js Add-in API** for dynamic branded Outlook signature injection and profile sync—adopted by **100% of corporate staff**, saving **10+ hours/month** in manual IT updates.
+
+### 5. Real-Time Warehouse BI & Aging Inventory Liquidation *(Bosch India)*
+- Automated **Oracle SQL to Power BI** refresh pipelines across **10,000+ SKU locations**, saving **8+ hours/week**, improving high-rack space utilization by **10%**, and clearing **20% of aging stock** within 5 months.
+
+---
+
+## 💼 Career Progression
+
+```mermaid
+timeline
+    title ~6.5 Years Combined Experience (Operations + Analytics, BI & Software)
+    2018 – 2021 : Nova Carbons Pvt Ltd : Production Supervisor (Tirunelveli)
+    2021 – 2023 : Anna University : MBA – Operations & Business Analytics (CGPA 7.9)
+    Feb – Jul 2023 : Bosch India : Dashboard Developer & Data Analyst Intern
+    2023 – 2025 : Reliance Retail Ltd : Senior Executive – Operations (Chennai)
+    Sep 2025 – Present : UVID Consulting : Software & Data Solutions Engineer (Chennai)
+```
+
+<details>
+<summary><b>📋 Expand Detailed Experience Highlights</b></summary>
+
+- **UVID Consulting (Sep 2025 – Present):** Modernized SQL/Groovy OLAP ETL pipelines (-35% load time, 100% GL/CapEx reconciliation); built 10+ Jedox Web self-service templates; pioneered Next.js + Microsoft Fabric Text-to-DAX portal; engineered M365 Graph API / Office.js Outlook add-in; published 40+ WordPress pages and 30+ blog posts (+50% publishing speed, +25% engagement).
+- **Reliance Retail Ltd (Oct 2023 – Apr 2025):** Reduced operational bottlenecks by 15% across 5+ core processes via Advanced Excel gap analysis; extracted and reconciled 10,000+ SAP ERP rows for 100% accurate weekly executive KPI reports; cut JioMart order processing delays by 12% across 3 regional hubs.
+- **Bosch India (Feb 2023 – Jul 2023):** Automated Oracle SQL to Power BI refresh pipelines (8+ hrs/week saved); improved high-rack utilization by 10% across 10,000+ SKU locations; cleared 20% of aging stock within 5 months.
+- **Nova Carbons Pvt Ltd (Jun 2018 – Jun 2021):** Supervised a 15+ member manufacturing team (+12% daily production efficiency); authored 15+ SOPs (-10% onboarding time and defect rates); reduced equipment idle time by 8% across 3 daily shifts.
+
+</details>
+
+---
+
+## 🚀 Technical Projects
+
+| Project | Stack | Key Outcome |
+| :--- | :--- | :--- |
+| **Full-Stack Enterprise Web Platform & QA** | `Next.js` `React.js` `Node.js` `MySQL` `Firebase` `Supabase` | Built 2 multi-module enterprise apps (approvals, booking, orders); resolved 25+ critical bugs pre-launch. |
+| **ACID-Compliant Sales Order Database** | `MySQL` `Stored Procedures` `Triggers` `3NF` | Engineered 8 stored procedures & 18 triggers (`AFTER UPDATE`) for cart validation and 100% rollback readiness. |
+| **E-Commerce Pipeline & Low-Stock Alerts** | `PostgreSQL` `3NF ERD` `Power BI` `DAX` | Modeled 10+ normalized tables feeding live Power BI dashboards with `<200` unit low-stock alerts. |
+| **Strategic Sales & Profitability Analyzer** | `Power BI` `DAX` `Power Query` `Excel` | Analyzed 2+ years of sales history to isolate margin drivers and top 20% profitable accounts. |
+| **Macro-Economic & Health Dashboard** | `Power BI` `Data Modeling` | Interactive multi-page dashboard tracking GDP, inflation, and unemployment across 5+ nations. |
 
 ---
 
 ## 🎓 Education & Certifications
 
-### 🎓 Education
-- **MBA in Operations & Business Analytics** – Anna University Regional Campus, Tirunelveli (2021–2023) • CGPA: 7.93
-- **BE in Mechanical Engineering** – University VOC College of Engineering, Tuticorin (2013–2017) • CGPA: 6.7
+- **MBA – Operations & Business Analytics** — Anna University, Tirunelveli *(Jun 2021 – Apr 2023)* · CGPA: **7.9**
+- **BE – Mechanical Engineering** — Anna University (VOC College of Engineering), Thoothukudi *(Jul 2013 – Apr 2017)* · CGPA: **6.7**
 
-### 🏆 Certifications
-- **Data Analytics Full Stack (Python, MySQL, Power BI)** – SLA Institute, KK Nagar • July 2025 <a href="https://drive.google.com/file/d/15M-VrdrrXCM2lQArXgBAX6GPBxoB34lD/view?usp=drivesdk" target="_blank">(link)</a>
-- **IBM - Python 101 for Data Science** • July 2025 <a href="https://courses.etrain.skillsnetwork.site/certificates/0824dec341f244faafdb4b1e41cba70b" target="_blank">(link)</a>
-- **IBM - Machine Learning with Python** • July 2025 <a href="https://courses.etrain.skillsnetwork.site/certificates/c02a168e98e0417d8f2767d169fe7edd" target="_blank">(link)</a>
+<details>
+<summary><b>🏅 Certifications (4)</b></summary>
 
----
+- **Data Analytics Full Stack (Python, SQL, Power BI)** — SLA Institute *(Jul 2025)*
+- **Python 101 for Data Science, Machine Learning & Data Visualization with Python** — IBM *(Jul 2025)*
+- **PostgreSQL Database Administration & SQL** — Udemy *(Jul 2023)*
+- **Modern UI/UX Dashboard Design in Power BI Desktop** — Udemy *(Jul 2023)*
 
-## 🚀 Projects
-### <a href="https://github.com/rajeshsj12/SQL_Project/tree/main/Sales%20Order%20DB%20Architecture%20with%20ACID-Compliant%20Business%20Logic" target="_blank">🗄️ 1. Sales Order DB Architecture with ACID-Compliant Business Logic </a>
-- Developed an end-to-end relational database system for managing customer, order, and inventory data with full ACID-compliant logic in MySQL
-- Created optimized stored procedures to insert customer data with validation (duplicate email/phone checks), stock updates, and real-time cart management logic
-- Implemented AFTER UPDATE triggers for audit logging of changes in order details, ensuring full data traceability and rollback readiness
-- Applied data normalization (3NF) and indexing strategies on customer demographics and location fields to improve query performance
-- Designed table partitioning on registration date to prepare for scalability and future data growth
-- Ensured transactional integrity using TCL commands (COMMIT, ROLLBACK, SAVEPOINT) within complex business logic
-- 🧰 **Tools**: MySQL, SQL, Database Design
-
-### 🏬 2. Warehouse Operational Efficiency Dashboard (Internship @ Bosch Ltd.)
-- Built a Power BI dashboard using data from an Oracle SQL database to provide real-time view of warehouse stock accuracy
-- Analyzed warehouse utilization rates through Power BI and Oracle SQL, pinpointing underutilization in high-rack storage areas
-- 📈 Recommended tailored adjustments in manufacturing orders based on data insights
-- Formulated solution for liquidating aging inventory by leveraging Oracle SQL data extraction and Power BI reporting
-- 🧰 **Tools**: Power BI, Oracle SQL, DAX
-
-### <a href="https://github.com/rajeshsj12/E-commerce_Sales_Analytics_with_PostgreSQL_PowerBI" target="_blank"> 🛒 3. E-commerce Sales Analytics (PostgreSQL + Power BI) </a.
-- Stored data in PostgreSQL with schema constraints and foreign keys from CSV files
-- Designed relational schema (ERD with Customers, Products, Inventory, Orders) ensuring normalization and data integrity
-- Connected PostgreSQL with Power BI to create interactive dashboards visualizing sales trends, top products, customer demographics, and low-stock alerts
-- 📊 Delivered key insights: festive season sales spikes, high-performing categories (Home & Electronics), regional performance (South & West), inventory alerts on products with <200 stock
-- 🧰 **Tools**: PostgreSQL, Power BI, SQL, Data Modeling
-
-### <a href="https://github.com/rajeshsj12/PowerBI_Projects/tree/main/Strategic%20Sales%20and%20Profit%20Analyzer" target="_blank"> 📦 4. Strategic Sales & Profitability Analyzer </a>
-- Designed comprehensive tool in Power BI and Excel to analyze sales development and profitability trends
-- 🎯 Identified top 20% of profitable customers and markets through advanced analytics
-- Visualized key sales metrics and broke down performance across various channels
-- 🧰 **Tools**: Power BI, Excel, DAX
-
-### <a href="https://github.com/rajeshsj12/PowerBI_Projects/tree/main/Macro%20Economic%20Analysis" target="_blank"> 🌐 5. Macroeconomic & Health Indicator Analysis </a>
-- Developed analytical tool in Power BI to explore country-level macroeconomic and health indicators
-- 🔍 Enabled visual comparison of economic and health trends (GDP, inflation, unemployment) between different nations
-- 🧰 **Tools**: Power BI, Excel
+</details>
 
 ---
 
-## 💼 Professional Experience
+## 📈 Dynamic GitHub Analytics & Animations
 
-| Role                                           | Company                   | Duration                   | Location        |
-|------------------------------------------------|---------------------------|----------------------------|-----------------|
-| Senior Executive                              | Reliance Retail Ltd       | Nov 2023 – Apr 2025        | Chennai         |
-| Intern - Logistics Dept (Data Analyst)       | Bosch Ltd.                | Feb 2023 – Jul 2023        | Gangaikondan    |
-| Production Experience / Team Lead            | Nova Carbons Pvt Ltd.     | Jun 2018 – Jun 2021        | Tirunelveli     |
-
-### 💼 Senior Executive - Reliance Retail Ltd (1.5 years)
-*November 2023 - April 2025, Chennai*
-- Analyzed sales, inventory, and customer service data from **SAP ERP** to track business performance and identify improvement areas
-- Conducted gap analysis on 5+ core sales processes using advanced Excel, **reducing process bottlenecks by over 15%**
-- Investigated JioMart's order handling data, providing findings that contributed to optimizing workflows and improving customer satisfaction scores
-
-### 📊 Intern(Data Analyst/Visualization) - Bosch Ltd (3.5 months)
-*February 2023 - July 2023, Gangaikondan plant*
-- Built Power BI dashboard using Oracle SQL database data to provide real-time view of warehouse stock accuracy
-- Analyzed warehouse utilization rates, **pinpointing underutilization in high-rack storage areas** and recommending manufacturing order adjustments
-- Formulated and implemented solution for liquidating aging inventory through Oracle SQL data extraction and Power BI reporting
-
-### 👥 Production Experience - Nova Carbons Pvt Ltd (3 years)
-*June 2018 - June 2021, Tirunelveli*
-- Monitored performance metrics for production team of 8, identifying operational inefficiencies and streamlining workflows
-- Authored and maintained key operational documents including Standard Operating Procedures (SOPs)
-- Tracked and reported production data, supporting management in making data-driven decisions about resource allocation
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rajeshsj12&show_icons=true&theme=radical" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajeshsj12&layout=compact&theme=radical" alt="Top Languages"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=100&section=footer" alt="Footer"/>
-</p>
+<!--
+  Tip from awesome-github-profile-readme:
+  - Keep your existing GitHub Stats, Streak, Trophies, and Activity Graph image lines right here.
+  - To add the animated Contribution Snake, set up the Platane/snk GitHub Action in this repo.
+-->
